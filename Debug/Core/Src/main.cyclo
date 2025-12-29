@@ -1,0 +1,10 @@
+../Core/Src/main.c:104:5:main	1
+../Core/Src/main.c:202:6:SystemClock_Config	4
+../Core/Src/main.c:253:13:MX_UART7_Init	5
+../Core/Src/main.c:301:13:MX_GPIO_Init	1
+../Core/Src/main.c:350:6:HAL_GPIO_EXTI_Callback	2
+../Core/Src/main.c:367:6:StartDefaultTask	1
+../Core/Src/main.c:385:6:StartBluetoothTask	1
+../Core/Src/main.c:413:6:StartLedTask	1
+../Core/Src/main.c:433:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:451:6:Error_Handler	1
